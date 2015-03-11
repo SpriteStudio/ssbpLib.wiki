@@ -107,6 +107,12 @@ ssbpLibに含まれる、SS5PlayerPlatform.cpp　には環境に合わせて処�
   Ver.4互換設定には対応しておりません。  
   アニメーションのプロジェクトの設定＞互換性にあるVer.4のすべてチェックを外した状態でアニメーションを作成してください。  
 
+## <a name="download">ダウンロード
+Players フォルダの Cocos2d-x フォルダの中にソースファイルとヘッダファイルがあります。  
+任意のプロジェクトに追加して使用してください。  
+[master 版](https://github.com/SpriteStudio/sspbLib/tree/master/Players/)  
+[develop 版](https://github.com/SpriteStudio/sspbLib/tree/develop/Players/)  
+
 ## <a name="inquiry">お問い合わせ
 
 ### <a href="https://github.com/SpriteStudio/sspbLib/labels/question" target="_blank">FAQ</a>
