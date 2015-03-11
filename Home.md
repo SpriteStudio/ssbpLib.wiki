@@ -100,6 +100,7 @@ ssbpLibに含まれる、SS5PlayerPlatform.cpp　には環境に合わせて処�
 - Y座標の原点について
   サンプルでは左上を原点（座標0,0）としていますが、プラットフォームによっては下が原点になる場合があります。  
   SS5Player.cppのvoid Player::setFrame(int frameNo)関数に記述されている次の行を編集してください。  
+
   ```
 float y        = flags & PART_FLAG_POSITION_Y ? (float)-reader.readS16() : (float)-init->positionY;		//上がマイナスなので反転させる
 float y        = flags & PART_FLAG_POSITION_Y ? (float)reader.readS16() : (float)init->positionY;
