@@ -41,10 +41,6 @@ X回転、Y回転、カラーブレンド、頂点変形、Xサイズ(出力し�
   - 使用ライブラリ  
 pngの表示に[Artlet2D](http://sprocket.babyblue.jp/html/hsp_artlet2d.htm)を使用しています。  
 
-## DLLのビルド環境  
-SS5PlayerDll.dllはVisual Studio 2013 Express for Windows Desktopで作成されています。  
-必要に合わせてDLL側に関数を追加してください。  
-
 ## 取得方法  
 \samples\hspフォルダに格納されています。  
 
@@ -52,5 +48,7 @@ SS5PlayerDll.dllはVisual Studio 2013 Express for Windows Desktopで作成され
 - Players/ssbpLibForHSP/SS5PlayerDll：HSPから利用するランタイムDLLのソース一式です。
 
 ## DLLビルド方法
+## DLLのビルド環境  
+SS5PlayerDll.dllはVisual Studio 2013 Express for Windows Desktopで作成されています。  
 SS5PlayerDllに含まれるSS5PlayerDll.slnをVisual Studio 2013 Express for Windows Desktopで開きビルドしてください。  
 
