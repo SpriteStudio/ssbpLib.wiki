@@ -1,48 +1,33 @@
-# ssbpLib v1.0
+==============================================================================
 
-## 概要
+# ssbpLib v1.0.0
 
-OPTPiX SpriteStudio 5 で制作したアニメーションデータを再生するための情報を作成するアニメータです。
-C++で作られたゲームやアプリに使用する事ができます。
+  Copyright(C) Web Technology Corp. All rights reserved.
 
+==============================================================================
 
-ssbpLib自体はファイルの読み込み、描画の機能を持っていません。
-ssbpのバイナリデータからアニメーション情報を解析しゲーム側の描画へリクエストを行う部分を担当します。
+## <a name="abut">概要
+OPTPiX SpriteStudio 5 で制作したアニメーションデータを再生するための情報を作成するアニメータです。  
+C++で作られたゲームやアプリに使用する事ができます。  
 
+ssbpLib自体はファイルの読み込み、描画の機能を持っていません。  
+ssbpのバイナリデータからアニメーション情報を解析しゲーム側の描画へリクエストを行う部分を担当します。  
 
-ssbpファイルの読み込み部分、パーツステータスをもとに描画する部分を環境に合わせて作成していただくことで、プラットフォームに依存せずにOPTPiX SpriteStudio 5 で作成したアニメーションを表示させる事ができます。
+ssbpファイルの読み込み部分、パーツステータスをもとに描画する部分を環境に合わせて作成していただくことで、プラットフォームに依存せずにOPTPiX SpriteStudio 5 で作成したアニメーションを表示させる事ができます。  
 
+- 免責事項  
+本ソフトウェアは**評価版**であり、動作検証、評価を目的として配布しているため、  
+何らかの不具合が含まれている可能性があることをご了承いただいた上で、  
+ご利用いただきますようお願い致します。  
 
-## ご注意
+## <a name="use">使用手順  
+1. Ss5Converterを使って再生するデータを変換します。  
 
-本ソフトウェアは**評価版**であり、動作検証、評価を目的として配布しているため、
-何らかの不具合が含まれている可能性があることをご了承いただいた上で、
-ご利用いただきますようお願い致します。
+[Ss5Converterの使い方はこちらを参照してください](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
+ ※コンバーターが更新されていると正しく再生されない可能性があります。最新のコンバーターを使用してください。  
 
-## サンプルプログラム
-
-DXライブラリでアニメーションを再生するサンプルプログラムを付属していますので移植する際の参考にしてください。
-VisualStadioでDXライブラリの設定を行い、sssample.cppファイルと、SSPlayerフォルダをプロジェクトに追加してください。
-Resourcesフォルダの中身を実行ファイルと同じ場所か、デバッグ＞作業ディレクトリに設定したフォルダにコピーしてください。
-
-
-Visual Studio Express 2013 for Windows Desktop、DXライブラリで動作を確認しています。
-ssbpとpngがあれば再生する事ができますが、Resourcesフォルダにsspjも含まれています。
-
-
-SpriteStudio5-SDK\samples\ssbpLib\basic
-
-## 使用手順
-
-1. Ss5Converterを使って再生するデータを変換します。
-
- [Ss5Converterの使い方はこちらを参照してください](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
-
- ※コンバーターが更新されていると正しく再生されない可能性があります。最新のコンバーターを使用してください。
-
-1. プログラム側へ組み込みます。
-
-  例として sample.sspj を変換して作られた sample.ssbp に含まれるアニメーションを再生する場合は以下の様になります。
+1. プログラム側へ組み込みます。  
+  例として sample.sspj を変換して作られた sample.ssbp に含まれるアニメーションを再生する場合は以下の様になります。  
   ```
   #include "SS5Player.h"
   
@@ -64,7 +49,6 @@ SpriteStudio5-SDK\samples\ssbpLib\basic
   //再生するモーションを設定
   ssplayer->play("character_template_3head/stance");		// アニメーション名を指定(ssae名/アニメーション名も可能、詳しくは後述)
 
-
   //表示位置を設定
   ssplayer->setPosition(1280/2, 720);
   //スケール設定
@@ -76,12 +60,11 @@ SpriteStudio5-SDK\samples\ssbpLib\basic
   //反転を設定
   ssplayer->setFlip(false, false);
 
-
-  //メインループで呼び出してください。
+  //---メインループで呼び出してください。---
   ssplayer->update(dt);					//プレイヤーの更新
   ssplayer->draw();						//プレイヤーの描画
 
-
+  //---終了処理で呼び出してください。---
   終了処理で resman、player を delete してください。
   //テクスチャの解放
   resman->releseTexture("character_template1");
@@ -90,34 +73,100 @@ SpriteStudio5-SDK\samples\ssbpLib\basic
   delete (resman);
   ```
 
-  その他の再生、制御方法についてはサンプルプログラムや SS5Player.hのPlayer クラスのコメントをご覧ください。
+  その他の再生、制御方法についてはサンプルプログラムや SS5Player.hのPlayer クラスのコメントをご覧ください。  
 
-## プラットフォーム対応
+## <a name="sample">サンプルプログラム  
+DXライブラリでアニメーションを再生するサンプルプログラムを付属していますので移植する際の参考にしてください。  
+VisualStadioでDXライブラリの設定を行い、sssample.cppファイルと、SSPlayerフォルダをプロジェクトに追加してください。  
+Resourcesフォルダの中身を実行ファイルと同じ場所か、デバッグ＞作業ディレクトリに設定したフォルダにコピーしてください。  
 
-ssbpLibに含まれる、SS5PlayerPlatform.cpp　には環境に合わせて処理を作成する必要のある関数がまとめられています。
-  
+Visual Studio Express 2013 for Windows Desktop、DXライブラリで動作を確認しています。  
+ssbpとpngがあれば再生する事ができますが、Resourcesフォルダにsspjも含まれています。  
+
+samples\ssbpLib\basic  
+フォルダにサンプルプログラムが含まれています。  
+
+## <a name="platform">プラットフォーム対応  
+ssbpLibに含まれる、SS5PlayerPlatform.cpp　には環境に合わせて処理を作成する必要のある関数がまとめられています。  
+
 - sspjファイルの読み込み 
 - テクスチャの作成、解放 
 - パーツの表示
 
 を作成環境に合わせてカスタマイズしてください。
 
-## 制限される機能
+## <a name="seigen">制限される機能
 
-- カラーブレンドについて
-  
-  カラーブレンドは独自のシェーダーを作成しないと実現できないと思います。
-  サンプルではシェーダーの部分はコメントになっているため、作成する場合はssShader_frag.h、CustomSpriteのコメントとなってるシェーダー処理を参考にしてください。
+- カラーブレンドについて  
+  カラーブレンドは独自のシェーダーを作成しないと実現できないと思います。  
+  サンプルではシェーダーの部分はコメントになっているため、作成する場合はssShader_frag.h、CustomSpriteのコメントとなってるシェーダー処理を参考にしてください。  
 
-- Ver.4互換について
-  
-  Ver.4互換設定には対応しておりません。
-  アニメーションのプロジェクトの設定＞互換性にあるVer.4のすべてチェックを外した状態でアニメーションを作成してください。
+- Ver.4互換について  
+  Ver.4互換設定には対応しておりません。  
+  アニメーションのプロジェクトの設定＞互換性にあるVer.4のすべてチェックを外した状態でアニメーションを作成してください。  
 
+## <a name="inquiry">お問い合わせ
 
-## [既知の不具合](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=bug%2CCocos2d-x&page=1&state=open)
+### <a href="https://github.com/SpriteStudio/sspbLib/labels/question" target="_blank">FAQ</a>
 
-## [未対応の課題](https://github.com/SpriteStudio/SpriteStudio5-SDK/issues?labels=Cocos2d-x&page=1&state=open)
+### <a name="report_issue_bug">不具合を報告する
+1. <a href="https://github.com/SpriteStudio/sspbLib/labels/bug" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
 
+1. 同じ内容の報告があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
 
-## [リファレンス](http://spritestudio.github.io/SpriteStudio5-SDK/ssbpLib/index.html)
+1. 同じ内容の報告がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - ページ右の [Add Labels] で[bug]を選択します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入します。
+  - 同じ欄に、ご利用のSS5Player のバージョンを記載
+  - 同じ欄に、ご利用のcocos2d-x のバージョンを記載
+ - [Submit new issue] を押して完了です。
+
+1. 再現データの添付が必要な場合
+ - メール添付にて送付してください。
+ - 宛て先はウェブテクノロジの専用アドレス `github-spritestudio@webtech.co.jp` になります。
+ - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[sspbLib]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>
+ - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
+ - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
+
+### <a name="report_issue_question">質問を投稿する
+1. <a href="https://github.com/SpriteStudio/sspbLib/labels/question" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
+
+1. 同じ内容の質問があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の質問がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - ページ右の [Add Labels] で[question]を選択します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入して、
+ - [Submit new issue] を押して完了です。
+
+### <a name="report_issue_request">要望を投稿する
+1. <a href="https://github.com/SpriteStudio/sspbLib/labels/request" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
+
+1. 同じ内容の要望があった場合
+ - 何か追加情報がある場合はコメントに書いて下さい。
+
+1. 同じ内容の要望がない場合
+ - [New Issue]ボタンを押して新規作成します。
+ - ページ右の [Add Labels] で[request]を選択します。
+ - 概要を Title に記入し、
+ - 詳細を Leave a comment に記入して、
+ - [Submit new issue] を押して完了です。
+
+### 旧バージョンのドキュメントについて
+[SpriteStudioArchiveをご参照ください。](https://github.com/SpriteStudioArchive)  
+
+==============================================================================
+
+株式会社ウェブテクノロジ  
+http://www.webtech.co.jp/  
+Copyright(C) Web Technology Corp.  
+
+==============================================================================
+
+* SpriteStudio, Web Technologyは、株式会社ウェブテクノロジの登録商標です。
+* その他の商品名は各社の登録商標または商標です。
