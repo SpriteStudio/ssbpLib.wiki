@@ -12,6 +12,9 @@
 - [サンプルプログラム](https://github.com/SpriteStudio/sspbLib/wiki#sample)
 - [プラットフォーム対応](https://github.com/SpriteStudio/sspbLib/wiki#platform)
 
+### 関連ライブラリ
+- [関連ライブラリ](https://github.com/SpriteStudio/sspbLib/wiki#kanren)
+
 ### ご注意
 - [制限される機能](https://github.com/SpriteStudio/sspbLib/wiki#seigen)
 
