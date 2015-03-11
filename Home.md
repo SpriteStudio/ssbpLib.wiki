@@ -21,9 +21,10 @@ ssbpファイルの読み込み部分、パーツステータスをもとに描�
 ご利用いただきますようお願い致します。  
 
 ## <a name="use">使用手順  
-1. Ss5Converterを使って再生するデータを変換します。  
+1. Ss5Converterを使ってアニメデータからsspbファイルを作製します。
+  Ss5ConverterはSpriteStudio5SDKに含まれています。  
+ [こちらを参照してください](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
-[Ss5Converterの使い方はこちらを参照してください](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)  
  ※コンバーターが更新されていると正しく再生されない可能性があります。最新のコンバーターを使用してください。  
 
 1. プログラム側へ組み込みます。  
