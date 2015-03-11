@@ -103,6 +103,7 @@ ssbpLibに含まれる、SS5PlayerPlatform.cpp　には環境に合わせて処�
 
   ```
 float y        = flags & PART_FLAG_POSITION_Y ? (float)-reader.readS16() : (float)-init->positionY;		//上がマイナスなので反転させる
+下の様に変更します。
 float y        = flags & PART_FLAG_POSITION_Y ? (float)reader.readS16() : (float)init->positionY;
   ```
 
