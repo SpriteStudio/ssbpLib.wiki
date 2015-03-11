@@ -85,7 +85,7 @@ Resourcesフォルダの中身を実行ファイルと同じ場所か、デバ�
 Visual Studio Express 2013 for Windows Desktop、DXライブラリで動作を確認しています。  
 ssbpとpngがあれば再生する事ができますが、Resourcesフォルダにsspjも含まれています。  
 
-samples\ssbpLib\basic  
+samples\DXLibrary\basic  
 フォルダにサンプルプログラムが含まれています。  
 
 ## <a name="platform">プラットフォーム対応  
@@ -106,6 +106,11 @@ float y        = flags & PART_FLAG_POSITION_Y ? (float)-reader.readS16() : (floa
 下の様に変更します。
 float y        = flags & PART_FLAG_POSITION_Y ? (float)reader.readS16() : (float)init->positionY;
   ```
+
+## <a name="kanren">関連ライブラリ  
+- sspbLib For HSP  
+  sspbLibをHSPで使えるようにしました。  
+  [こちらを参照してください。]()  
 
 ## <a name="seigen">制限される機能
 
