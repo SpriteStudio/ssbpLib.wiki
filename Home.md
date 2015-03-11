@@ -109,7 +109,6 @@ float y        = flags & PART_FLAG_POSITION_Y ? (float)reader.readS16() : (float
 
 ## <a name="kanren">関連ライブラリ  
 - sspbLib For HSP  
-  sspbLibをHSPで使えるようにしました。  
   [こちらを参照してください。](https://github.com/SpriteStudio/sspbLib/wiki/ssbpLib-For-HSP)  
 
 ## <a name="seigen">制限される機能
