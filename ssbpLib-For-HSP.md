@@ -48,7 +48,6 @@ pngの表示に[Artlet2D](http://sprocket.babyblue.jp/html/hsp_artlet2d.htm)を�
 - Players/ssbpLibForHSP/SS5PlayerDll：HSPから利用するランタイムDLLのソース一式です。
 
 ## DLLビルド方法
-## DLLのビルド環境  
 SS5PlayerDll.dllはVisual Studio 2013 Express for Windows Desktopで作成されています。  
 SS5PlayerDllに含まれるSS5PlayerDll.slnをVisual Studio 2013 Express for Windows Desktopで開きビルドしてください。  
 
