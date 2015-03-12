@@ -30,7 +30,7 @@ ssbpToXML は Ss5Converter で出力したsspbファイルをC#等で使用し�
   例：  
      ssbpToXML.exe C:\xxx\sample.ssbp  
 　  
-  同じssbpのあるフォルダにsample.xmlファイルが作成されます。  
+  ssbpファイルのフォルダにsample.xmlファイルが作成されます。  
 
 3. ゲームへの組み込み  
   PlayStationMobile で利用するためのサンプルプログラムを公開しています。  
