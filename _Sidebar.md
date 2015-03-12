@@ -13,10 +13,10 @@
 - [プラットフォーム対応](https://github.com/SpriteStudio/sspbLib/wiki#platform)
 
 ### 関連ライブラリ
-- [sspbLib For HSP](https://github.com/SpriteStudio/sspbLib/wiki/ssbpLib-For-HSP)
+- [ssbpLib For HSP](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpLib-For-HSP)
 
 ### 派生ツール
-- [sspbToXML](https://github.com/SpriteStudio/sspbLib/wiki/ssbpToXML)
+- [ssbpToXML](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpToXML)
 
 ### ご注意
 - [制限される機能](https://github.com/SpriteStudio/sspbLib/wiki#seigen)
