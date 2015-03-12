@@ -14,7 +14,7 @@
 - [プラットフォーム対応](https://github.com/SpriteStudio/ssbpLib/wiki#platform)
 
 ### 関連ライブラリ
-- [ssbpLib For HSP](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpLib-For-HSP)
+- [ssbpLib For HSP](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpLibForHSP)
 
 ### 派生ツール
 - [ssbpToXML](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpToXML)
