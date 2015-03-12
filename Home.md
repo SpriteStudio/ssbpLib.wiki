@@ -151,7 +151,7 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
  - ページ右の [Add Labels] で[bug]を選択します。
  - 概要を Title に記入し、
  - 詳細を Leave a comment に記入します。
-  - 同じ欄に、ご利用のssbpLib のバージョンを記載
+  - 同じ欄に、ご利用のバージョンを記載
  - [Submit new issue] を押して完了です。
 
 1. 再現データの添付が必要な場合
