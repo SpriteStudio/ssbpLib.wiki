@@ -42,8 +42,6 @@ X回転、Y回転、カラーブレンド、頂点変形、Xサイズ(出力し�
 pngの表示に[Artlet2D](http://sprocket.babyblue.jp/html/hsp_artlet2d.htm)を使用しています。  
 
 ## 取得方法  
-\samples\hspフォルダに格納されています。  
-
 - samples/HSP/SS5Player：アニメを再生するためのHSPのサンプルプログラムです。
 - Players/ssbpLibForHSP/SS5PlayerDll：HSPから利用するランタイムDLLのソース一式です。
 
