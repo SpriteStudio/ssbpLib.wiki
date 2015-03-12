@@ -9,6 +9,7 @@
 
 ### 使い方
 - [使用手順](https://github.com/SpriteStudio/ssbpLib/wiki#use)
+- [リファレンス](https://github.com/SpriteStudio/ssbpLib/wiki#reference)
 - [サンプルプログラム](https://github.com/SpriteStudio/ssbpLib/wiki#sample)
 - [プラットフォーム対応](https://github.com/SpriteStudio/ssbpLib/wiki#platform)
 
