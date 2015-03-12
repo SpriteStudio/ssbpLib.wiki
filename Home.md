@@ -109,7 +109,13 @@ float y        = flags & PART_FLAG_POSITION_Y ? (float)reader.readS16() : (float
 
 ## <a name="kanren">関連ライブラリ  
 - sspbLib For HSP  
+  HSPでsspbを読み込みアニメーションを行うランタイムDLLです。  
   [こちらを参照してください。](https://github.com/SpriteStudio/sspbLib/wiki/ssbpLib-For-HSP)  
+
+## <a name="kanren">派生ツール  
+- sspbToXML  
+  sspbをXMLに変換するコンバータです。  
+  [こちらを参照してください。](https://github.com/SpriteStudio/sspbLib/wiki/sspbToXML)  
 
 ## <a name="seigen">制限される機能
 
