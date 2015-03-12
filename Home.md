@@ -76,6 +76,9 @@ ssbpファイルの読み込み部分、パーツステータスをもとに描�
 
   その他の再生、制御方法についてはサンプルプログラムや SS5Player.hのPlayer クラスのコメントをご覧ください。  
 
+## <a name="reference">リファレンス
+  再生、制御方法については [SS5Player.h](https://github.com/SpriteStudio/ssbpLib/blob/master/Players/ssbpLib/SS5Player.h) のPlayer クラスのコメントをご覧ください。  
+
 ## <a name="sample">サンプルプログラム  
 [DXライブラリ](http://homepage2.nifty.com/natupaji/DxLib/)でアニメーションを再生するサンプルプログラムを付属していますので移植する際の参考にしてください。  
 
