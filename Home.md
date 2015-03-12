@@ -131,7 +131,7 @@ float y        = flags & PART_FLAG_POSITION_Y ? (float)reader.readS16() : (float
   アニメーションのプロジェクトの設定＞互換性にあるVer.4のすべてチェックを外した状態でアニメーションを作成してください。  
 
 ## <a name="download">ダウンロード
-Players フォルダの Cocos2d-x フォルダの中にソースファイルとヘッダファイルがあります。  
+Players フォルダの ssbpLib フォルダの中にソースファイルとヘッダファイルがあります。  
 任意のプロジェクトに追加して使用してください。  
 [master 版](https://github.com/SpriteStudio/ssbpLib/tree/master/Players/)  
 [develop 版](https://github.com/SpriteStudio/ssbpLib/tree/develop/Players/)  
@@ -151,8 +151,7 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
  - ページ右の [Add Labels] で[bug]を選択します。
  - 概要を Title に記入し、
  - 詳細を Leave a comment に記入します。
-  - 同じ欄に、ご利用のSS5Player のバージョンを記載
-  - 同じ欄に、ご利用のcocos2d-x のバージョンを記載
+  - 同じ欄に、ご利用のssbpLib のバージョンを記載
  - [Submit new issue] を押して完了です。
 
 1. 再現データの添付が必要な場合
