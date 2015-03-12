@@ -36,6 +36,10 @@ ssbpToXML は Ss5Converter で出力したsspbファイルをC#等で使用し�
   PlayStationMobile で利用するためのサンプルプログラムを公開しています。  
   [こちらを参照してください。]()
 
+## XMLファイルのカスタマイズ    
+  main.cppファイルのoutputdata関数でXML用のテキストを出力しています。 
+  出力するアトリビュート情報を追加したい場合はpartdata[idx]の内容を出力してください。
+
 ## 取得方法  
 - Tools\ssbpToXML.zip：コンバータのWindows用実行ファイルです。  
 - ssbpToXML：コンバータのソースコードです。  
