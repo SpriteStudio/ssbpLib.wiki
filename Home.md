@@ -21,7 +21,7 @@ ssbpファイルの読み込み部分、パーツステータスをもとに描�
 ご利用いただきますようお願い致します。  
 
 ## <a name="use">使用手順  
-1. Ss5Converterを使ってアニメデータからsspbファイルを作製します。
+1. Ss5Converterを使ってアニメデータからssbpファイルを作製します。
   Ss5ConverterはSpriteStudio5SDKに含まれています。  
  [こちらを参照してください](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
@@ -108,14 +108,14 @@ float y        = flags & PART_FLAG_POSITION_Y ? (float)reader.readS16() : (float
   ```
 
 ## <a name="kanren">関連ライブラリ  
-- sspbLib For HSP  
-  HSPでsspbを読み込みアニメーションを行うランタイムDLLです。  
-  [こちらを参照してください。](https://github.com/SpriteStudio/sspbLib/wiki/ssbpLib-For-HSP)  
+- ssbpLib For HSP  
+  HSPでssbpを読み込みアニメーションを行うランタイムDLLです。  
+  [こちらを参照してください。](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpLib-For-HSP)  
 
 ## <a name="kanren">派生ツール  
-- sspbToXML  
-  sspbをXMLに変換するコンバータです。  
-  [こちらを参照してください。](https://github.com/SpriteStudio/sspbLib/wiki/sspbToXML)  
+- ssbpToXML  
+  ssbpをXMLに変換するコンバータです。  
+  [こちらを参照してください。](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpToXML)  
 
 ## <a name="seigen">制限される機能
 
@@ -130,15 +130,15 @@ float y        = flags & PART_FLAG_POSITION_Y ? (float)reader.readS16() : (float
 ## <a name="download">ダウンロード
 Players フォルダの Cocos2d-x フォルダの中にソースファイルとヘッダファイルがあります。  
 任意のプロジェクトに追加して使用してください。  
-[master 版](https://github.com/SpriteStudio/sspbLib/tree/master/Players/)  
-[develop 版](https://github.com/SpriteStudio/sspbLib/tree/develop/Players/)  
+[master 版](https://github.com/SpriteStudio/ssbpLib/tree/master/Players/)  
+[develop 版](https://github.com/SpriteStudio/ssbpLib/tree/develop/Players/)  
 
 ## <a name="inquiry">お問い合わせ
 
-### <a href="https://github.com/SpriteStudio/sspbLib/labels/question" target="_blank">FAQ</a>
+### <a href="https://github.com/SpriteStudio/ssbpLib/labels/question" target="_blank">FAQ</a>
 
 ### <a name="report_issue_bug">不具合を報告する
-1. <a href="https://github.com/SpriteStudio/sspbLib/labels/bug" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
+1. <a href="https://github.com/SpriteStudio/ssbpLib/labels/bug" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
 
 1. 同じ内容の報告があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
@@ -155,12 +155,12 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
 1. 再現データの添付が必要な場合
  - メール添付にて送付してください。
  - 宛て先はウェブテクノロジの専用アドレス `github-spritestudio@webtech.co.jp` になります。
- - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[sspbLib]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>
+ - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[ssbpLib]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>
  - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
  - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
 
 ### <a name="report_issue_question">質問を投稿する
-1. <a href="https://github.com/SpriteStudio/sspbLib/labels/question" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
+1. <a href="https://github.com/SpriteStudio/ssbpLib/labels/question" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
 
 1. 同じ内容の質問があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
@@ -173,7 +173,7 @@ Players フォルダの Cocos2d-x フォルダの中にソースファイルと�
  - [Submit new issue] を押して完了です。
 
 ### <a name="report_issue_request">要望を投稿する
-1. <a href="https://github.com/SpriteStudio/sspbLib/labels/request" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
+1. <a href="https://github.com/SpriteStudio/ssbpLib/labels/request" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
 
 1. 同じ内容の要望があった場合
  - 何か追加情報がある場合はコメントに書いて下さい。
