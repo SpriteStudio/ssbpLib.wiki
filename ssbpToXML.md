@@ -28,7 +28,7 @@ ssbpToXML は Ss5Converter で出力したsspbファイルをC#等で使用し�
   コマンドプロンプトを起動し、ssbpToXML.exe を実行します。  
   第一引数に ssbp のパスを設定します。  
   例：  
-     ssbpToXML.exe sample.ssbp  
+     ssbpToXML.exe C:\xxx\sample.ssbp  
 　  
   同じssbpのあるフォルダにsample.xmlファイルが作成されます。  
 
