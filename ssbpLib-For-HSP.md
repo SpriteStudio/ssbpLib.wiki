@@ -49,5 +49,24 @@ pngの表示に[Artlet2D](http://sprocket.babyblue.jp/html/hsp_artlet2d.htm)を�
 
 ## DLLビルド方法
 SS5PlayerDll.dllはVisual Studio 2013 Express for Windows Desktopで作成されています。  
-SS5PlayerDllに含まれるSS5PlayerDll.slnをVisual Studio 2013 Express for Windows Desktopで開きビルドしてください。  
+SS5PlayerDllに含まれるSS5PlayerDll.slnをVisual Studio 2013 Express for Windows Desktopで開きreleaseビルドしてください。 
+releaseフォルダに作成されたSS5PlayerDll.dllが作成されます。
+
+- 新規にプロジェクトを作成する場合  
+  - プロジェクトの新規作成  
+    Visual C++＞Win32プロジェクトを選択します。  
+    アプリケーションの種類をDLLに変更します。  
+    追加のオプションを空のプロジェクトにチェックします。  
+
+  - ソースファイルの追加  
+    SS5PlayerDll.cpp、SS5PlayerDll.def、ssbpLibに含まれるソースコードをプロジェクトに追加します。
+
+  - プロパティの変更  
+    構成をReleaseに変更します。
+    全般＞文字セットをマルチバイト文字セットを使用するに変更します。  
+    C++＞コード生成＞ランタイムライブラリをマルチスレッド(/MT)に変更します。  
+    リンカ＞入力＞モジュール定義ファイルをSS5PlayerDll.defに変更します。  
+
+
+
 
