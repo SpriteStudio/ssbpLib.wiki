@@ -1,6 +1,6 @@
 ==============================================================================
 
-# ssbpLib For HSP　v1.0.0
+# ssbpLib For HSP
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
