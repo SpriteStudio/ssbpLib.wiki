@@ -13,7 +13,7 @@
 - [プラットフォーム対応](https://github.com/SpriteStudio/sspbLib/wiki#platform)
 
 ### 関連ライブラリ
-- [関連ライブラリ](https://github.com/SpriteStudio/sspbLib/wiki#kanren)
+- [sspbLib For HSP](https://github.com/SpriteStudio/sspbLib/wiki/ssbpLib-For-HSP)
 
 ### ご注意
 - [制限される機能](https://github.com/SpriteStudio/sspbLib/wiki#seigen)
