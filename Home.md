@@ -1,6 +1,6 @@
 ==============================================================================
 
-# ssbpLib v1.0.1
+# ssbpLib v1.0.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
