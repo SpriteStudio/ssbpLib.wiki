@@ -3,7 +3,7 @@
 - [ライセンス](https://github.com/SpriteStudio/ssbpLib/blob/master/LICENSE)
 
 ### アップデート
-- [更新履歴](https://github.com/SpriteStudio/ssbpLib/blob/develop/CHANGELOG.md)
+- [更新履歴](https://github.com/SpriteStudio/ssbpLib/commits/develop)
 - [既知の不具合](https://github.com/SpriteStudio/ssbpLib/issues?labels=bug&page=1&state=open)
 - [未対応の課題](https://github.com/SpriteStudio/ssbpLib/issues?q=is%3Aopen+-label%3Aquestion+-label%3Abug)
 
