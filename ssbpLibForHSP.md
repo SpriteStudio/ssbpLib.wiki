@@ -10,6 +10,9 @@
 OPTPiX SpriteStudio 5 で作成したアニメーションを[HSP](http://hsp.tv/)で再生するための拡張ランタイムライブラリです。  
 HSP用Dllを作成するソースとHSPで利用するためのサンプルプログラムが含まれています。  
 
+## 対応するSpriteStudio 5 SDKのバージョン  
+OPTPiX SpriteStudio 5 SDK v1.4.5に含まれるSs5Converterで動作確認をしています。  
+
 ## 使い方
 1. Ss5Converterを使ってアニメデータからsspbファイルを作製します。
   Ss5ConverterはSpriteStudio5SDKに含まれています。  
