@@ -18,7 +18,7 @@ OPTPiX SpriteStudio 5 SDK v1.4.5に含まれるSs5Converterで動作確認をし
   Ss5ConverterはSpriteStudio5SDKに含まれています。  
  [こちらを参照してください](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
- ※コンバーターが更新されていると正しく再生されない可能性があります。最新のコンバーターを使用してください。
+ ※対応バージョンのコンバーターを使用してください。
 
 2. 作成したssbpと画像ファイルをゲームのリソースフォルダに置きSS5PlayerDllを使用して読み込みます。  
 SS5PlayerDllからアニメーションのステータスを取得してHSP側で表示を行います。  
