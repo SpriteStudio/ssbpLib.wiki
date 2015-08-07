@@ -25,6 +25,7 @@ ssbpファイルの読み込み部分、パーツステータスをもとに描�
 )を参照してください。  
 - 対応するSpriteStudio 5 SDKのバージョン  
 OPTPiX SpriteStudio 5 SDK v1.4.5に含まれるSs5Converterで動作確認をしています。  
+
 ## （重要）SpriteStudio5.5の対応について
 SpriteStudio5.5では機能追加に伴いアニメーションファイルのフォーマットが変更（新機能分の情報が追加）となります。  
   
