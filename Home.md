@@ -27,12 +27,8 @@ ssbpファイルの読み込み部分、パーツステータスをもとに描�
 OPTPiX SpriteStudio 5 SDK v1.5.0に含まれるSs5Converterで動作確認をしています。  
 
 ## （重要）SpriteStudio5.5の対応について
-SpriteStudio5.5では機能追加に伴いアニメーションファイルのフォーマットが変更（新機能分の情報が追加）となります。  
-  
-SSDK v1.4.5では新機能エフェクト機能を使用したアニメーションを使用した場合に、Ss5Converterからssbpファイルを作成するとワーニングの表示を行い、NULLパーツへ変換し出力する事でssbpの互換性を維持します。  
-事故を防ぐためにもOPTPiX SpriteStudio 5 SDK v1.4.5に付属されているSs5Converterへ更新していただきますようにお願いいたします。
-  
-SpriteStudio5.5の新機能に対応したSSDKをv1.5.0、ssbpLibをv1.1.0として、sspbファイルの互換性のない形で作成する予定です。  
+SpriteStudio5.5では機能追加に伴いアニメーションファイルのフォーマットが変更（新機能分の情報が追加）となりました。  
+ssbpLib　v1.1.0とssbpLib　v1.0.x系では、sspbファイルの互換性がありません。  
 プロジェクトの都合などでssbpファイルのフォーマットを変更できない場合はSSDK v1.4.5とssbpLib v1.0.1を継続して使用する事を検討してください。  
 
 ## <a name="use">使用手順  
@@ -42,7 +38,11 @@ SpriteStudio5.5の新機能に対応したSSDKをv1.5.0、ssbpLibをv1.1.0とし
 
  ※コンバーターが更新されていると正しく再生されない可能性があります。最新のコンバーターを使用してください。  
 
-1. プログラム側へ組み込みます。  
+2. プロジェクトへファイルを追加します。
+  本リポジトリに含まれるSSPlayerフォルダ以下のファイルをプロジェクトへ追加します。
+  SSPlayerフォルダに含まれるフォルダ構成のまま追加してください。
+
+3. プログラム側へ組み込みます。  
   例として sample.sspj を変換して作られた sample.ssbp に含まれるアニメーションを再生する場合は以下の様になります。  
   ```
   #include "SS5Player.h"
@@ -82,8 +82,6 @@ SpriteStudio5.5の新機能に対応したSSDKをv1.5.0、ssbpLibをv1.1.0とし
 
   //---終了処理で呼び出してください。---
   終了処理で resman、player を delete してください。
-  //テクスチャの解放
-  resman->releseTexture("character_template1");
   //SS5Playerの削除
   delete (ssplayer);
   delete (resman);
