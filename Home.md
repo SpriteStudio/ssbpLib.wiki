@@ -114,14 +114,8 @@ ssbpLibに含まれる、SS5PlayerPlatform.cpp　には環境に合わせて処�
 を作成環境に合わせてカスタマイズしてください。
 
 - Y座標の原点について
-  サンプルでは左上を原点（座標0,0）としていますが、プラットフォームによっては下が原点になる場合があります。  
-  SS5Player.cppのvoid Player::setFrame(int frameNo)関数に記述されている次の行を編集してください。  
-
-  ```
-float y        = flags & PART_FLAG_POSITION_Y ? (float)-reader.readS16() : (float)-init->positionY;		//上がマイナスなので反転させる
-下の様に変更します。
-float y        = flags & PART_FLAG_POSITION_Y ? (float)reader.readS16() : (float)init->positionY;
-  ```
+  サンプルでは左下を原点（座標0,0）として上方向がプラスとなっています。上方向をマイナスとして描画する場合、 
+  SS5Player.hに定義されている#define UP_MINUSを有効にしてください。  
 
 ## <a name="kanren">関連ライブラリ  
 - ssbpLib For HSP  
@@ -134,10 +128,12 @@ float y        = flags & PART_FLAG_POSITION_Y ? (float)reader.readS16() : (float
   [こちらを参照してください。](https://github.com/SpriteStudio/ssbpLib/wiki/ssbpToXML)  
 
 ## <a name="seigen">制限される機能
-
 - カラーブレンドについて  
-  カラーブレンドは独自のシェーダーを作成しないと実現できないと思います。  
+  サンプルではカラーブレンド乗算のみ対応しています。それ以外のカラーブレンド方法を利用する場合は独自のシェーダーを作成しないと実現できないと思います。  
   サンプルではシェーダーの部分はコメントになっているため、作成する場合はssShader_frag.h、CustomSpriteのコメントとなってるシェーダー処理を参考にしてください。  
+
+- XY回転について
+  内部的には座標の計算は行っていますが描画に反映させていません。
 
 - Ver.4互換について  
   Ver.4互換設定には対応しておりません。  
