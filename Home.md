@@ -1,6 +1,6 @@
 ==============================================================================
 
-# ssbpLib v1.0.1
+# ssbpLib v1.1.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -24,7 +24,7 @@ ssbpファイルの読み込み部分、パーツステータスをもとに描�
 過去バージョンについては[対応バージョン一覧](https://github.com/SpriteStudio/ssbpLib/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7
 )を参照してください。  
 - 対応するSpriteStudio 5 SDKのバージョン  
-OPTPiX SpriteStudio 5 SDK v1.4.5に含まれるSs5Converterで動作確認をしています。  
+OPTPiX SpriteStudio 5 SDK v1.5.0に含まれるSs5Converterで動作確認をしています。  
 
 ## （重要）SpriteStudio5.5の対応について
 SpriteStudio5.5では機能追加に伴いアニメーションファイルのフォーマットが変更（新機能分の情報が追加）となります。  
