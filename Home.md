@@ -40,7 +40,9 @@ v1.0.x系とsspbファイルの互換性がありません。プロジェクト�
 
 2. プロジェクトへファイルを追加します。
   本リポジトリに含まれるSSPlayerフォルダ以下のファイルをプロジェクトへ追加します。
-  SSPlayerフォルダに含まれるフォルダ構成のまま追加してください。
+  SSPlayerフォルダに含まれるフォルダ構成のまま追加してください。  
+  ゲーム側で#include "SS5Player.h"を行うとプレイヤークラスを使用する事ができます。  
+
 
 3. プログラム側へ組み込みます。  
   例として sample.sspj を変換して作られた sample.ssbp に含まれるアニメーションを再生する場合は以下の様になります。  
@@ -61,9 +63,9 @@ v1.0.x系とsspbファイルの互換性がありません。プロジェクト�
   //それぞれのプラットフォームに合わせたパスへ変更してください。
   resman->addData("character_template_comipo\\character_template1.ssbp");
   //プレイヤーにリソースを割り当て
-  ssplayer->setData("character_template1");					// ssbpファイル名（拡張子不要）
+  ssplayer->setData("character_template1");			// ssbpファイル名（拡張子不要）
   //再生するモーションを設定
-  ssplayer->play("character_template_3head/stance");		// アニメーション名を指定(ssae名/アニメーション名も可能、詳しくは後述)
+  ssplayer->play("character_template_3head/stance");		// アニメーション名を指定(ssae名/アニメーション名)
 
   //表示位置を設定
   ssplayer->setPosition(1280/2, 720);
@@ -78,7 +80,7 @@ v1.0.x系とsspbファイルの互換性がありません。プロジェクト�
 
   //---メインループで呼び出してください。---
   ssplayer->update(dt);					//プレイヤーの更新
-  ssplayer->draw();						//プレイヤーの描画
+  ssplayer->draw();					//プレイヤーの描画
 
   //---終了処理で呼び出してください。---
   終了処理で resman、player を delete してください。
@@ -138,6 +140,10 @@ ssbpLibに含まれる、SS5PlayerPlatform.cpp　には環境に合わせて処�
 - Ver.4互換について  
   Ver.4互換設定には対応しておりません。  
   アニメーションのプロジェクトの設定＞互換性にあるVer.4のすべてチェックを外した状態でアニメーションを作成してください。  
+
+- DXライブラリでの色合いについて
+  不透明度が設定されたパーツの色合いがSpeiteStudio上と異なります。  
+  適用している不透明度の値は同じようなので、色合いの違いについてはDXライブラリ特有の仕様となります。  
 
 ## <a name="download">ダウンロード
 Players フォルダの ssbpLib フォルダの中にソースファイルとヘッダファイルがあります。  
