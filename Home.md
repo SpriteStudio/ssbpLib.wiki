@@ -149,7 +149,7 @@ ssbpLibに含まれる、SS5PlayerPlatform.cpp　には環境に合わせて処�
   SS5Player.hに定義されている#define UP_MINUSを有効にしてください。  
 
 - 文字コードについて  
-  サンプルではUTF-8(CRLF)で記述されています。使用する環境に合わせて文字コードを保存しなおして使用してください。  
+  ソースコードはUTF-8(CRLF)で記述されています。使用する環境に合わせて文字コードを保存しなおして使用してください。  
 
 ## <a name="kanren">関連ライブラリ  
 - ssbpLib For HSP  
