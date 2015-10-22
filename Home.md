@@ -97,7 +97,7 @@ resumeがanimeResumeに変更になりました。
   ssplayer->play("character_template_3head/stance");		// アニメーション名を指定(ssae名/アニメーション名)
 
   //表示位置を設定
-  ssplayer->setPosition(1280/2, 720);
+  ssplayer->setPosition(1280/2, 720/2);
   //スケール設定
   ssplayer->setScale(0.5f, 0.5f);
   //回転を設定
