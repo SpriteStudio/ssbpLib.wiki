@@ -191,16 +191,16 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
 <a href="https://github.com/SpriteStudio/ssbpLib/labels/request" target="_blank">Issuesページの要望だけ表示する場合はこちら</a>  
 
 ### 問い合わせを投稿する
-# (重要)投稿した内容について  
+- (重要)投稿した内容について  
 投稿した内容は全て一版に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 各プレイヤー、各ツールにはそれぞれのIssueへ投稿してください。
 
-# 質問をIssueへの書き込むにはGitHubのアカウントが必要です。  
+- 質問をIssueへの書き込むにはGitHubのアカウントが必要です。  
 アカウントをお持ちでない場合、[こちらのGitHubチュートリアル](https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A)を参考にアカウントを作成してください。
 
-# 投稿する
-- 先頭にバージョン番号をvX.X.Xとつけて概要を Title に記入し、詳細を Leave a comment に記入します。  
-- [Submit new issue] を押して完了です。  
+- 投稿する
+先頭にバージョン番号をvX.X.Xとつけて概要を Title に記入し、詳細を Leave a comment に記入します。  
+[Submit new issue] を押して完了です。  
   - <a href="https://github.com/SpriteStudio/ssbpLib/issues/" target="_blank">Issuesページ</a>を開き緑の[New Issue]ボタンを押して投稿フォームを開きます。  
   - <a href="https://github.com/SpriteStudio/ssbpLib/issues/new" target="_blank">Issuesページの投稿フォームはこちらも開けます。</a>  
 
@@ -210,6 +210,9 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
  - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[ssbpLib]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
  - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
  - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
+
+
+
 
 
 ### <a name="report_issue_bug">不具合を報告する
