@@ -185,7 +185,12 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
 
 ## <a name="inquiry">お問い合わせ
 
-### <a href="https://github.com/SpriteStudio/ssbpLib/labels/question" target="_blank">投稿する前にこちらのFAQをご確認ください。</a>
+### <a href="https://github.com/SpriteStudio/ssbpLib/issues" target="_blank">投稿する前にIssueページのFAQをご確認ください。</a>
+<a href="https://github.com/SpriteStudio/ssbpLib/labels/question" target="_blank">質問に絞って表示</a>  
+<a href="https://github.com/SpriteStudio/ssbpLib/labels/bug" target="_blank">不具合に絞って表示</a>  
+<a href="https://github.com/SpriteStudio/ssbpLib/labels/request" target="_blank">要望に絞って表示</a>  
+
+
 - (重要)投稿した内容について  
 投稿した内容は全て一版に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 各プレイヤー、各ツールにはそれぞれのIssueへ投稿してください。
