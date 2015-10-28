@@ -186,17 +186,20 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
 ## <a name="inquiry">お問い合わせ
 
 ### <a href="https://github.com/SpriteStudio/ssbpLib/issues" target="_blank">まずこちらのリンクからIssuesページのFAQをご確認ください。</a>
-<a href="https://github.com/SpriteStudio/ssbpLib/labels/question" target="_blank">Issuesページの質問だけ表示する</a>  
-<a href="https://github.com/SpriteStudio/ssbpLib/labels/bug" target="_blank">Issuesページの不具合だけ表示する</a>  
-<a href="https://github.com/SpriteStudio/ssbpLib/labels/request" target="_blank">Issuesページの要望だけ表示する</a>  
+<a href="https://github.com/SpriteStudio/ssbpLib/labels/question" target="_blank">Issuesページの質問だけ表示する場合はこちら</a>  
+<a href="https://github.com/SpriteStudio/ssbpLib/labels/bug" target="_blank">Issuesページの不具合だけ表示する場合はこちら</a>  
+<a href="https://github.com/SpriteStudio/ssbpLib/labels/request" target="_blank">Issuesページの要望だけ表示する場合はこちら</a>  
 
-
+### 問い合わせを投稿する
 - (重要)投稿した内容について  
 投稿した内容は全て一版に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 各プレイヤー、各ツールにはそれぞれのIssueへ投稿してください。
 
 - 質問をIssueへの書き込むにはGitHubのアカウントが必要です。  
 アカウントをお持ちでない場合、[こちら](https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A)を参考にアカウントを作成してください。
+
+- 投稿する
+<a href="https://github.com/SpriteStudio/ssbpLib/issues/new" target="_blank">Issuesページの要望だけ表示する場合はこちら</a>
 
 ### <a name="report_issue_bug">不具合を報告する
 1. <a href="https://github.com/SpriteStudio/ssbpLib/labels/bug" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
