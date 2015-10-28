@@ -185,17 +185,17 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
 
 ## <a name="inquiry">お問い合わせ
 
-### <a href="https://github.com/SpriteStudio/ssbpLib/issues" target="_blank">まずこちらのリンクからIssuesページのFAQをご確認ください。</a>
+### <a href="https://github.com/SpriteStudio/ssbpLib/issues" target="_blank">まずこちらのリンクからIssuesページを開き過去に投稿されたFAQをご確認ください。</a>
 <a href="https://github.com/SpriteStudio/ssbpLib/labels/question" target="_blank">Issuesページの質問だけ表示する場合はこちら</a>  
 <a href="https://github.com/SpriteStudio/ssbpLib/labels/bug" target="_blank">Issuesページの不具合だけ表示する場合はこちら</a>  
 <a href="https://github.com/SpriteStudio/ssbpLib/labels/request" target="_blank">Issuesページの要望だけ表示する場合はこちら</a>  
 
 ### 問い合わせを投稿する
-- (重要)投稿した内容について  
+- 投稿前にお読みください
+  - (重要)投稿した内容について**  
 投稿した内容は全て一版に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 各プレイヤー、各ツールにはそれぞれのIssueへ投稿してください。
-
-- 質問をIssueへの書き込むにはGitHubのアカウントが必要です。  
+  - 質問をIssueへの書き込むにはGitHubのアカウントが必要です。  
 アカウントをお持ちでない場合、[こちらのGitHubチュートリアル](https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A)を参考にアカウントを作成してください。
 
 - 投稿する
