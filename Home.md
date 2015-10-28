@@ -199,10 +199,10 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
   - 質問をIssueへの書き込むにはGitHubのアカウントが必要です。  
 アカウントをお持ちでない場合、[こちらのGitHubチュートリアル](https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A)を参考にアカウントを作成してください。
 
-- 投稿する
+- 投稿する  
 先頭にバージョン番号をvX.X.Xとつけて概要を Title に記入し、詳細を Leave a comment に記入します。  
-[Submit new issue] を押して完了です。担当者が確認しコメントいたします。  
-  - <a href="https://github.com/SpriteStudio/ssbpLib/issues/" target="_blank">Issuesページ</a>を開き緑の[New Issue]ボタンを押して投稿フォームを開きます。  
+[Submit new issue] を押して完了です。後ほど担当者が確認しコメントいたします。  
+  - <a href="https://github.com/SpriteStudio/ssbpLib/issues/" target="_blank">Issuesページを開き</a>右上にある緑の[New Issue]ボタンを押して投稿フォームを開きます。  
   - <a href="https://github.com/SpriteStudio/ssbpLib/issues/new" target="_blank">Issuesページの投稿フォームはこちらも直接開けます。</a>  
 
 - 再現データの添付が必要な場合  
