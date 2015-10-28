@@ -189,10 +189,11 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
 <a href="https://github.com/SpriteStudio/ssbpLib/labels/question" target="_blank">Issuesページの質問だけ表示する場合はこちら</a>  
 <a href="https://github.com/SpriteStudio/ssbpLib/labels/bug" target="_blank">Issuesページの不具合だけ表示する場合はこちら</a>  
 <a href="https://github.com/SpriteStudio/ssbpLib/labels/request" target="_blank">Issuesページの要望だけ表示する場合はこちら</a>  
+同じ内容の質問があった場合、何か追加情報がある場合はコメントに書いて下さい。  
 
-### 問い合わせを投稿する
+### 質問、不具合、要望を投稿する
 - 投稿前にお読みください
-  - (重要)投稿した内容について**  
+  - **(重要)投稿した内容について**  
 投稿した内容は全て一版に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 各プレイヤー、各ツールにはそれぞれのIssueへ投稿してください。
   - 質問をIssueへの書き込むにはGitHubのアカウントが必要です。  
@@ -200,9 +201,9 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
 
 - 投稿する
 先頭にバージョン番号をvX.X.Xとつけて概要を Title に記入し、詳細を Leave a comment に記入します。  
-[Submit new issue] を押して完了です。  
+[Submit new issue] を押して完了です。担当者が確認しコメントいたします。  
   - <a href="https://github.com/SpriteStudio/ssbpLib/issues/" target="_blank">Issuesページ</a>を開き緑の[New Issue]ボタンを押して投稿フォームを開きます。  
-  - <a href="https://github.com/SpriteStudio/ssbpLib/issues/new" target="_blank">Issuesページの投稿フォームはこちらも開けます。</a>  
+  - <a href="https://github.com/SpriteStudio/ssbpLib/issues/new" target="_blank">Issuesページの投稿フォームはこちらも直接開けます。</a>  
 
 - 再現データの添付が必要な場合  
   - メール添付にて送付してください。  
@@ -210,43 +211,6 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
  - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[ssbpLib]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
  - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
  - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
-
-
-
-
-
-### <a name="report_issue_bug">不具合を報告する
-1. <a href="https://github.com/SpriteStudio/ssbpLib/labels/bug" target="_blank">こちら</a>で既に同じ内容の不具合が無いかご確認ください。  
-
-1. 同じ内容の報告があった場合
- - 何か追加情報がある場合はコメントに書いて下さい。
-
-1. 同じ内容の報告がない場合
- - [New Issue]ボタンを押して新規作成します。
-
-### <a name="report_issue_question">質問を投稿する
-1. <a href="https://github.com/SpriteStudio/ssbpLib/labels/question" target="_blank">こちら</a>で既に同じ内容の質問が無いかご確認ください。  
-
-1. 同じ内容の質問があった場合
- - 何か追加情報がある場合はコメントに書いて下さい。
-
-1. 同じ内容の質問がない場合
- - [New Issue]ボタンを押して新規作成します。
- - 先頭にバージョン番号をvX.X.Xとつけて概要を Title に記入し、
- - 詳細を Leave a comment に記入して、
- - [Submit new issue] を押して完了です。
-
-### <a name="report_issue_request">要望を投稿する
-1. <a href="https://github.com/SpriteStudio/ssbpLib/labels/request" target="_blank">こちら</a>で既に同じ内容の要望が無いかご確認ください。  
-
-1. 同じ内容の要望があった場合
- - 何か追加情報がある場合はコメントに書いて下さい。
-
-1. 同じ内容の要望がない場合
- - [New Issue]ボタンを押して新規作成します。
- - 先頭にバージョン番号をvX.X.Xとつけて概要を Title に記入し、
- - 詳細を Leave a comment に記入して、
- - [Submit new issue] を押して完了です。
 
 ### 旧バージョンのドキュメントについて
 [SpriteStudioArchiveをご参照ください。](https://github.com/SpriteStudioArchive)  
