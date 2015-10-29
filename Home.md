@@ -191,9 +191,9 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
 <a href="https://github.com/SpriteStudio/ssbpLib/labels/request" target="_blank">Issuesページの要望だけ表示する場合はこちら</a>  
 同じ内容の質問があった場合、何か追加情報がある場合はコメントに書いて下さい。  
 
-### 質問、不具合、要望の投稿方法はこちら
-- 投稿前にお読みください
-  - **(重要)投稿した内容について**  
+### 質問、不具合、要望を投稿する方法
+- **投稿前に必ずお読みください**  
+  - (重要)投稿した内容について  
 投稿した内容は全て一般に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
 各プレイヤー、各ツールにはそれぞれのIssueへ投稿してください。
   - 質問をIssueへの書き込むにはGitHubのアカウントが必要です。  
@@ -202,7 +202,7 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
 - 投稿する  
 Title欄に先頭にバージョン番号をvX.X.Xとつけて概要を記入し、Leave a comment に詳細を記入します。  
 [Submit new issue] ボタンを押して完了です。後ほど担当者が確認しコメントいたします。  
-  - <a href="https://github.com/SpriteStudio/ssbpLib/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の<a href="https://github.com/SpriteStudio/ssbpLib/issues/new" target="_blank">[New Issue]ボタン</a>を押すと投稿フォームが開きます。  
+  - <a href="https://github.com/SpriteStudio/ssbpLib/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の[New Issue]ボタンを押すと投稿フォームが開きます。  
 ![New Issueボタン](https://raw.githubusercontent.com/wiki/SpriteStudio/SpriteStudio5-SDK/image/newissue.png)
 
 - 再現データの添付が必要な場合  
