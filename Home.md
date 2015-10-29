@@ -202,11 +202,10 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
 - 投稿する  
 先頭にバージョン番号をvX.X.Xとつけて概要を Title に記入し、詳細を Leave a comment に記入します。  
 [Submit new issue] を押して完了です。後ほど担当者が確認しコメントいたします。  
-  - <a href="https://github.com/SpriteStudio/ssbpLib/issues/" target="_blank">Issuesページを開き</a>緑の<a href="https://github.com/SpriteStudio/ssbpLib/issues/new" target="_blank">[New Issue]ボタン</a>を押して投稿フォームを開きます。  
+  - <a href="https://github.com/SpriteStudio/ssbpLib/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の<a href="https://github.com/SpriteStudio/ssbpLib/issues/new" target="_blank">[New Issue]ボタン</a>を押すと投稿フォームが開きます。  
 
 - 再現データの添付が必要な場合  
-  - メール添付にて送付してください。  
-  - 宛て先はウェブテクノロジの専用アドレス `github-spritestudio@webtech.co.jp` になります。  
+  - ウェブテクノロジの専用メールアドレス `github-spritestudio@webtech.co.jp` に添付して送付してください。  
  - <a href="mailto:github-spritestudio@webtech.co.jp?subject=[ssbpLib]Inquiry&body=Issue%20のURL:%0d%0a※issue投稿後のURLをコピーペーストして下さい。">クリックするとメーラーが起動します。</a>  
  - **※送信する前に宛先が上記アドレスと相違ないかご確認ください。**
  - **※重要なデータを含んでいる場合は、.zip を暗号化し、パスワードは別途お知らせください。**
