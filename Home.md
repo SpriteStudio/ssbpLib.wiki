@@ -195,9 +195,9 @@ Players フォルダの ssbpLib フォルダの中にソースファイルとヘ
 - **投稿前に必ずお読みください**  
   - (重要)投稿した内容について  
 投稿した内容は全て一般に公開されますので個人情報や機密情報を記載しないようにご注意ください。  
-各プレイヤー、各ツールにはそれぞれのIssueへ投稿してください。
   - 質問をIssueへの書き込むにはGitHubのアカウントが必要です。  
 アカウントをお持ちでない場合、[こちらのGitHubチュートリアル](https://git-scm.com/book/ja/v2/GitHub-%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88%E3%81%AE%E6%BA%96%E5%82%99%E3%81%A8%E8%A8%AD%E5%AE%9A)を参考にアカウントを作成してください。
+  - 別のプレイヤー、別のツールの質問は<a href="http://www.webtech.co.jp/help/ja/spritestudio/inquiries/" target="_blank">それぞれのページ</a>へ投稿してください。
 
 - 投稿する  
 Title欄に先頭にバージョン番号をvX.X.Xとつけて概要を記入し、Leave a comment に詳細を記入します。  
