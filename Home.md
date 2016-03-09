@@ -178,8 +178,7 @@ ssbpLibに含まれる、SS5PlayerPlatform.cpp　には環境に合わせて処�
 ## <a name="download">ダウンロード
 Players フォルダの ssbpLib フォルダの中にソースファイルとヘッダファイルがあります。  
 任意のプロジェクトに追加して使用してください。  
-[master 版](https://github.com/SpriteStudio/ssbpLib/tree/master/Players/)  
-[develop 版](https://github.com/SpriteStudio/ssbpLib/tree/develop/Players/)  
+[各バージョンのダウンロードはこちら](https://github.com/SpriteStudio/ssbpLib/releases)  
 
 ## <a name="inquiry">お問い合わせ
 
