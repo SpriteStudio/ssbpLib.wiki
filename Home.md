@@ -58,6 +58,7 @@ resumeがanimeResumeに変更になりました。
  [こちらを参照してください](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
  ※コンバーターが更新されていると正しく再生されない可能性があります。最新のコンバーターを使用してください。  
+ ※SpriteStudio5本体からエクスポートするssbaファイルはSSPlayer用ファイルとなります。SS5Playerでは使用できませんのでご注意ください。  
 
 2. プロジェクトへファイルを追加します。
   本リポジトリに含まれるSSPlayerフォルダ以下のファイルをプロジェクトへ追加します。
