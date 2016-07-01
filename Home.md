@@ -1,6 +1,6 @@
 ==============================================================================
 
-# ssbpLib v1.2.3
+# ssbpLib v1.3.0
 
   Copyright(C) Web Technology Corp. All rights reserved.
 
@@ -9,6 +9,7 @@
 ## <a name="abut">概要
 OPTPiX SpriteStudio 5 で制作したアニメーションデータを再生するための汎用C++ライブラリです。  
 C++で作られたゲームやアプリに使用する事ができます。  
+[更新内容はこちらのIssueを参照してください。](https://github.com/SpriteStudio/ssbpLib/issues)  
 
 ssbpLib自体はファイルの読み込み、描画の機能を持っていません。  
 ssbpのバイナリデータからアニメーション情報を解析しゲーム側の描画へリクエストを行う部分を担当します。  
@@ -24,8 +25,12 @@ ssbpファイルの読み込み部分、パーツステータスをもとに描�
 過去バージョンについては[対応バージョン一覧](https://github.com/SpriteStudio/ssbpLib/wiki/%E5%AF%BE%E5%BF%9C%E3%83%90%E3%83%BC%E3%82%B8%E3%83%A7%E3%83%B3%E4%B8%80%E8%A6%A7
 )を参照してください。  
 - 対応するSpriteStudio 5 SDKのバージョン  
-対応するssbpファイルのフォーマットバージョンは3です。  
-OPTPiX SpriteStudio 5 SDK v1.6.0に含まれるSs5Converterで動作確認をしています。  
+対応するssbpファイルのフォーマットバージョンは4です。  
+OPTPiX SpriteStudio 5 SDK v1.7.0に含まれるSs5Converterで動作確認をしています。  
+
+- 対応するSpriteStudio 5 のバージョン  
+OPTPiX SpriteStudio 5.7.0のエフェクトの挙動と同等になります。    
+プレイヤーをアップデートする場合はOPTPiX SpriteStudio 5.7.0でエフェクトファイルの調整、確認を行ってください。  
 
 ## （重要）SS5PlayerとSpriteStudioSDKの互換性について  
 SpriteStudioSDKに付属されているSs5converterで出力するssbpファイルにはフォーマットバージョンが存在します。  
