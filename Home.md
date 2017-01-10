@@ -58,14 +58,14 @@ pauseがanimePauseに変更になりました。
 resumeがanimeResumeに変更になりました。  
 
 ## <a name="use">使用手順  
-1. Ss5Converterを使ってアニメデータからssbpファイルを作製します。
+1. Ss5Converterを使ってアニメデータからssbpファイルを作製します。  
   Ss5ConverterはSpriteStudio5SDKに含まれています。  
  [こちらを参照してください](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%BC%E3%82%BF%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9)
 
  ※コンバーターが更新されていると正しく再生されない可能性があります。最新のコンバーターを使用してください。  
  ※SpriteStudio5本体からエクスポートするssbaファイルはSSPlayer用ファイルとなります。SS5Playerでは使用できませんのでご注意ください。  
 
-2. プロジェクトへファイルを追加します。
+2. プロジェクトへファイルを追加します。  
   本リポジトリに含まれるSSPlayerフォルダ以下のファイルをプロジェクトへ追加します。
   SSPlayerフォルダに含まれるフォルダ構成のまま追加してください。  
   ゲーム側で#include "SS5Player.h"を行うとプレイヤークラスを使用する事ができます。  
@@ -146,7 +146,7 @@ ssbpLibに含まれる、SS5PlayerPlatform.cpp　には環境に合わせて処�
   サンプルでは左下を原点（座標0,0）として上方向がプラスとなっています。  
   上方向をマイナスとして描画する場合、 
   void  Player::setPosition(float x, float y)内で、Yに画面の縦サイズから引いた値を設定する。  
-  SS5Player.hに定義されている#define UP_MINUSを有効にしてください。（2D機能で描画します）  
+  SS5Player.hに定義されている#define UP_MINUSを有効にしてください。（DXライブラリの2D機能で描画します）  
 
 - 文字コードについて  
   ソースコードはUTF-8(CRLF)で記述されています。使用する環境に合わせて文字コードを保存しなおして使用してください。  
